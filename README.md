@@ -16,3 +16,10 @@ This project implements authentication, role-based access, image uploads, and CR
 ---
 
 ## 📂 Project Structure
+project/
+│── controllers/ # Request handlers (auth, posts, users)
+│── middlewares/ # Authentication, validation, uploads, etc.
+│── models/ # Mongoose models (User, Post)
+│── routes/ # Express routes (auth, users, posts)
+│── utils/ # Custom error & validation helpers
+│── index.js # Main entry point
